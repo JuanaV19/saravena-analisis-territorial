@@ -1,0 +1,97 @@
+Análisis territorial agropecuario de Saravena, Arauca
+Copyright (c) 2026 Juana Valentina Rincón Prieto
+
+Este repositorio es un portafolio. Contiene material con distinto régimen de
+uso, que se aclara a continuación. Solo se licencia el trabajo original de la
+titular; los datos y productos de terceros quedan fuera (ver sección 3).
+
+
+=========================================================================
+1. CÓDIGO (MIT License)
+=========================================================================
+
+Aplica a los fragmentos de código Python/ArcPy publicados, por ejemplo los
+incluidos en scripts/.
+
+MIT License
+
+Copyright (c) 2026 Juana Valentina Rincón Prieto
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Aviso: los fragmentos son ejemplos extraídos de un flujo que depende de
+ArcGIS Pro, de una toolbox y de datos que no se publican. Se ofrecen como
+muestra y no como un paquete ejecutable.
+
+
+=========================================================================
+2. DOCUMENTACIÓN (Creative Commons Atribución-NoComercial 4.0 Internacional)
+=========================================================================
+
+Aplica al texto original del README, del resumen técnico (docs/), de la
+descripción metodológica, de los diagramas y de las tablas de validación
+elaboradas por la titular.
+
+Licencia: CC BY-NC 4.0
+Texto legal completo: https://creativecommons.org/licenses/by-nc/4.0/legalcode.es
+Resumen: https://creativecommons.org/licenses/by-nc/4.0/deed.es
+
+Se permite copiar, redistribuir y adaptar este material, siempre que:
+  - se atribuya la autoría a Juana Valentina Rincón Prieto,
+  - se indique si se hicieron cambios,
+  - no se use con fines comerciales.
+
+
+=========================================================================
+3. MATERIAL EXCLUIDO DE ESTAS LICENCIAS
+=========================================================================
+
+Las licencias anteriores NO cubren lo siguiente, que se conserva sujeto a sus
+propias condiciones:
+
+a) Datos de terceros: las capas, las clasificaciones y la información
+   proveniente de SIPRA, UPRA, SIAC y la Agencia Nacional de Tierras. Su uso y
+   redistribución dependen de las condiciones de cada fuente.
+
+b) Cartografía temática: los mapas incluyen contenido derivado de esas
+   fuentes. Se muestran con fines de portafolio y de consulta. Su
+   redistribución o uso comercial requiere comprobar antes las condiciones de
+   uso de los datos de origen.
+
+c) Trabajo académico grupal de 2025: los modelos base de ModelBuilder y los
+   productos del trabajo de la Especialización en Sistemas de Información
+   Geográfica de la Universidad Pedagógica y Tecnológica de Colombia (UPTC)
+   pertenecen a sus autores y no se licencian aquí.
+
+d) Material no publicado: el orquestador operativo completo, las
+   geodatabases, la toolbox y los insumos originales no forman parte de este
+   repositorio y no se otorga ningún derecho sobre ellos.
+
+e) Nombres e identidad: la licencia no concede derecho a usar el nombre de la
+   titular ni de la UPTC para sugerir aval o respaldo.
+
+
+=========================================================================
+4. LIMITACIÓN
+=========================================================================
+
+Los resultados descritos son productos académicos y de portafolio. No
+constituyen certificación oficial de calidad, de aptitud agropecuaria ni de
+exactitud jurídica de los límites, y no deben usarse como base para decisiones
+de uso del suelo sin verificación con las fuentes oficiales.
